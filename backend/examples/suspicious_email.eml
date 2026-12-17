@@ -1,0 +1,25 @@
+From: "Alex Mercer" <alex.mercer@novatech-internal.com>
+To: external.contact@rival-ventures.org
+Cc: personal.backup@proton.example
+Subject: Confidential R&D Firmware Specs - URGENT
+Date: Thu, 17 Dec 2026 02:14:33 -0800
+Message-ID: <20261217021433.9912@novatech-internal.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="SAMPLE_BOUNDARY_2026"
+
+--SAMPLE_BOUNDARY_2026
+Content-Type: text/plain; charset="utf-8"
+
+Hi,
+
+Please find the exported Project Helios firmware schematics attached.
+Do not reply to my corporate address after today.
+
+- Alex
+
+--SAMPLE_BOUNDARY_2026
+Content-Type: application/octet-stream
+Content-Disposition: attachment; filename="helios_schematics.zip"
+
+PK-SAMPLE-INERT-ATTACHMENT-BYTES
+--SAMPLE_BOUNDARY_2026--

@@ -1,0 +1,6 @@
+{
+  "name": "Corporate Espionage Forensic System",
+  "description": "Evidence Ingestion & Integrity Layer (Checkpoint 1) built with Python and FastAPI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
